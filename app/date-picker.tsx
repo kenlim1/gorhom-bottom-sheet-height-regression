@@ -41,11 +41,19 @@ export default function DatePickerScreen() {
         <Text>← Back to Home</Text>
       </Pressable>
 
+      {/*
+       * Local BottomSheetModalProvider is required here because this screen is
+       * presented as a native modal (presentation: 'modal' in _layout.tsx),
+       * which renders in a separate native view hierarchy that the root
+       * BottomSheetModalProvider in app/_layout.tsx cannot reach. Without
+       * this local provider, the bottom sheet inside a modal-presented screen
+       * does not render at all.
+       */}
       <BottomSheetModalProvider>
         <BottomSheetModal
           ref={bottomSheetModalRef}
           index={0}
-          snapPoints={["50%"]}
+          enableDynamicSizing={true}
           enableContentPanningGesture={false}
           handleComponent={() => null}
           backgroundStyle={styles.bottomSheetBackground}

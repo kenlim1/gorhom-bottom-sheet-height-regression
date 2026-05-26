@@ -8,7 +8,13 @@ export default function RootLayout() {
     <GestureHandlerRootView style={{ flex: 1 }}>
       <SafeAreaProvider>
         <BottomSheetModalProvider>
-          <Stack screenOptions={{ headerShown: false }} />
+          <Stack screenOptions={{ headerShown: false }}>
+            <Stack.Screen name="index" />
+            <Stack.Screen
+              name="date-picker"
+              options={{ presentation: "modal" }}
+            />
+          </Stack>
         </BottomSheetModalProvider>
       </SafeAreaProvider>
     </GestureHandlerRootView>

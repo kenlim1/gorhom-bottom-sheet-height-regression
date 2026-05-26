@@ -35,7 +35,7 @@ export default function Index() {
       <BottomSheetModal
         ref={infoBottomSheetModalRef}
         index={0}
-        snapPoints={["100%"]}
+        enableDynamicSizing={true}
         enableContentPanningGesture={false}
         handleComponent={() => null}
         backgroundStyle={styles.bottomSheetBackground}

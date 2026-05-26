@@ -56,7 +56,6 @@ export default InfoBottomSheet;
 
 const styles = StyleSheet.create({
   bottomSheetViewContainer: {
-    flex: 1,
     borderRadius: 20,
     backgroundColor: "#ffffff",
   },
@@ -88,7 +87,6 @@ const styles = StyleSheet.create({
     lineHeight: 32,
   },
   body: {
-    flex: 1,
     paddingHorizontal: 24,
     paddingTop: 24,
   },

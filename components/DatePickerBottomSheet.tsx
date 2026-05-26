@@ -40,7 +40,6 @@ export default DatePickerBottomSheet;
 
 const styles = StyleSheet.create({
   bottomSheetViewContainer: {
-    flex: 1,
     backgroundColor: "#ffffff",
   },
   actionRow: {
